@@ -1,0 +1,12 @@
+#import "style.typ": cite
+#cite(1,[M. R. Evans and S. N. Majumdar. Diffusion with stochastic resetting. _Phys. Rev. Lett._ *106*, 160601 (2011).],"10.1103/PhysRevLett.106.160601")
+#cite(2,[P. Julián-Salgado, L. Dagdug and D. Boyer. Diffusion with two resetting points. _Phys. Rev. E_ *109*, 024134 (2024).],"10.1103/PhysRevE.109.024134")
+#cite(3,[V. Méndez, R. Flaquer-Galmés and D. Campos. First-passage time of a Brownian searcher with stochastic resetting to random positions. _Phys. Rev. E_ *109*, 044134 (2024).],"10.1103/PhysRevE.109.044134")
+#cite(4,[P. Julián-Salgado, L. Dagdug and D. Boyer. Abrupt transitions in the optimization of diffusion with distributed resetting. _Phys. Rev. E_ *112*, 044110 (2025).],"10.1103/b15f-47qw")
+#cite(5,[M. R. Evans and S. N. Majumdar. Effects of refractory period on stochastic resetting. _J. Phys. A_ *52*, 01LT01 (2019).],"10.1088/1751-8121/aaf080")
+#cite(6,[G. García-Valladares, D. Gupta, A. Prados and C. A. Plata. Stochastic resetting with refractory periods: pathway formulation and exact results. _Phys. Scr._ *99*, 045234 (2024).],"10.1088/1402-4896/ad317b")
+#cite(7,[Z. He. Optimal distributed resetting with a refractory cost. Zenodo preprint (4 December 2026), §§ 2–5.],"10.5281/zenodo.24805511")
+#cite(8,[J. Ma, V. Rokhlin and S. Wandzura. Generalized Gaussian quadrature rules for systems of arbitrary functions. _SIAM J. Numer. Anal._ *33*, 971–996 (1996).],"10.1137/0733048")
+#cite(9,[H. Cheng, V. Rokhlin and N. Yarvin. Nonlinear optimization, quadrature, and interpolation. _SIAM J. Optim._ *9*, 901–923 (1999).],"10.1137/S1052623498349796")
+#cite(10,[A. Pal and V. V. Prasad. Landau-like expansion for phase transitions in stochastic resetting. _Phys. Rev. Research_ *1*, 032001(R) (2019).],"10.1103/PhysRevResearch.1.032001")
+#cite(11,[P. Julián-Salgado, P. Castro-Villarreal, L. Dagdug and D. Boyer. Critical and tricritical transitions in diffusion with stochastic resetting on a ring. _Phys. Rev. E_ *114*, 044142 (2026).],"10.1103/2fsc-jkq8")
